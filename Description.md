@@ -1,0 +1,1 @@
+The first experiments expose some cases of failure of the Principal's espsilon-greedy algorithm (underexploration and overexploration).
