@@ -1,0 +1,2 @@
+The first experiments expose some cases of failure of the Principal's $\espsilon$-greedy algorithm (underexploration and overexploration).
+![](https://github.com/incentivizedlearningbanditgame/Additional-Experiments/blob/main/simulation_multi_armed_T%3D40000_30_episodes_m%3D100_rewards_0_1_std.pdf)
